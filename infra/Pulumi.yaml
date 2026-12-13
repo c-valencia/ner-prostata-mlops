@@ -1,0 +1,7 @@
+name: ner-prostata-infra
+description: Taller 3 MLOps - NER próstata en AWS (ECS Express Mode)
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv

@@ -1,0 +1,19 @@
+# Prueba local de la aplicación completa (sin AWS): http://localhost:8501
+services:
+  api:
+    build: ./api
+    ports: ["8000:8000"]
+    environment:
+      MODEL_DIR: /models/current
+      API_KEY: ${API_KEY:-dev-key}
+      LOG_DIR: /logs
+    volumes:
+      - ./artifacts/model:/models/current:ro
+      - ./logs:/logs
+  ui:
+    build: ./ui
+    ports: ["8501:8501"]
+    environment:
+      API_URL: http://api:8000
+      API_KEY: ${API_KEY:-dev-key}
+    depends_on: [api]

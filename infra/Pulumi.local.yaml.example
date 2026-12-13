@@ -1,0 +1,9 @@
+# Se genera con los comandos de la guía; este archivo es solo de referencia.
+config:
+  aws:region: us-east-1
+  ner-prostata-infra:emulator: "true"
+  ner-prostata-infra:buildImages: "false"
+  ner-prostata-infra:deployServices: "true"
+  ner-prostata-infra:modelVersion: v1
+  ner-prostata-infra:apiKey:
+    secure: <cifrado por pulumi config set --secret>

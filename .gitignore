@@ -1,0 +1,21 @@
+artifacts/
+logs/
+mlruns/
+mlflow.db
+.venv*/
+venv/
+__pycache__/
+*.pyc
+monitoring/drift_report*.html
+infra/Pulumi.*.yaml.bak
+
+# --- Agregado al preparar la entrega ---
+# Configuracion del stack real: guarda la API key cifrada con la frase del grupo (no publicar)
+infra/Pulumi.aws.yaml
+infra/venv/
+# Datos clinicos del curso de PLN: se entregan por Drive, no en el repositorio
+data/raw/*.bio
+# Entornos y caches
+.venv-train/
+.venv-ops/
+.pytest_cache/

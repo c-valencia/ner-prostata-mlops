@@ -1,0 +1,4 @@
+evidently>=0.7,<0.8
+pandas>=2.2,<3
+requests>=2.32
+boto3>=1.35

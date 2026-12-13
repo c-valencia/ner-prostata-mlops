@@ -1,0 +1,7 @@
+encryptionsalt: v1:8DBSVf9ii+s=:v1:49GbKqtydmeERY9f:z9JPQ25qtYdkc/Ppo4vTz4CGVDOl5Q==
+config:
+  aws:region: us-east-1
+  ner-prostata-infra:emulator: "true"
+  ner-prostata-infra:modelVersion: v1
+  ner-prostata-infra:apiKey:
+    secure: v1:kxobVWwgYGV2isg5:ZqJ4qKW51898neO875HCsQvFQ6fO8IE=
